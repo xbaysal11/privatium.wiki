@@ -12,38 +12,31 @@
 
 [![Privatium](https://img.shields.io/badge/Privatium-v.1.0.0-00aced.svg)](https://github.com/xbaysal11/privatium)
 [![https://t.me/xbaysal11](https://img.shields.io/badge/%F0%9F%92%AC%20Telegram-xbaysal11-blue.svg)](https://t.me/xbaysal11)
+[![https://t.me/xbaysal11](https://img.shields.io/badge/sponsors-0-brightgreen)](https://t.me/xbaysal11)
 [![Privatium](https://img.shields.io/github/license/xbaysal11/privatium)](https://github.com/xbaysal11/privatium)
 [![Github](https://img.shields.io/github/followers/xbaysal11?style=social)](https://github.com/xbaysal11)
 [![Privatium](https://img.shields.io/github/stars/xbaysal11/privatium?style=social)](https://github.com/xbaysal11/privatium)
 
 ---
 
-## 1. DROPLET
+## Documentation
 
-[Droplet Creating Documentation](https://github.com/xbaysal11/privatium/blob/master/droplet/)
+- ### [1. Droplet Creating Documentation](https://github.com/xbaysal11/privatium/blob/master/droplet/)
 
----
+- ### [2. Screenshot Sharing Documentation](https://github.com/xbaysal11/privatium/blob/master/screenshot/)
 
-## 2. SCREENSHOT SHARING
+- ### [3. File Sharing Documentation](https://github.com/xbaysal11/privatium/blob/master/fileshare/)
 
-[Screenshot Sharing Documentation](https://github.com/xbaysal11/privatium/blob/master/screenshot/)
+- ### [4. VPN Documentation](https://github.com/xbaysal11/privatium/blob/master/vpn/)
 
----
-
-## 3. FILE SHARING
-
-[File Sharing Documentation](https://github.com/xbaysal11/privatium/blob/master/fileshare/)
+- ### [5. PROXY Documentation](https://github.com/xbaysal11/privatium/blob/master/proxy/)
 
 ---
 
-## 4. VPN
+### SPONSORS [[Become a sponsor](https://t.me/xbaysal11)]
 
-[VPN Documentation](https://github.com/xbaysal11/privatium/blob/master/vpn/)
+[![https://t.me/xbaysal11](https://img.shields.io/badge/sponsors-0-brightgreen)](https://t.me/xbaysal11)
 
----
+### LICENSE
 
-## 5. PROXY
-
-- [PROXY Documentation](https://github.com/xbaysal11/privatium/blob/master/proxy/)
-
----
+Privatium is [GPL licensed.](https://github.com/xbaysal11/privatium/blob/master/LICENSE)
